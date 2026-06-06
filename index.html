@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="./calcStyle.css">
+</head>
+<body class="calculator-body">
+    
+    
+
+    <div class="cal-container neumorphic" id="outer-container">
+
+<!-- history button -->
+        <div class="top-bar">
+
+    <button id="historyBtn"
+    class="neumorphic neumorphic_button ">📜 </button>
+
+</div>
+
+        <!-- display -->
+        <div class="display-container " id="display">
+
+            <input class="neumorphic" id="displayInput" type="text" readonly>
+
+
+        </div>      <!-- end of display -->
+    
+
+        <!-- invisible buttons div -->
+        <div class="button-container " id="buttons">
+
+            <button class="displayFunction neumorphic neumorphic_button ">=</button>
+
+            <button class="displayFunction neumorphic neumorphic_button">del</button>
+            <button class="displayFunction neumorphic neumorphic_button">AC</button>
+
+        <button class="displayFunction neumorphic neumorphic_button">/</button>
+        <button class="displayFunction neumorphic neumorphic_button">%</button>
+        <button class="displayFunction neumorphic neumorphic_button">.</button>
+
+
+        <button class="displayFunction neumorphic neumorphic_button" onclick="button(); ">1 </button>
+        <button class="displayFunction neumorphic neumorphic_button">2</button>
+        <button class="displayFunction neumorphic neumorphic_button">3</button>
+
+
+
+
+            <button class="displayFunction neumorphic neumorphic_button">4 </button>
+            <button class="displayFunction neumorphic neumorphic_button">5 </button>
+            <button class="displayFunction neumorphic neumorphic_button">6 </button>
+    
+            
+            <button class="displayFunction neumorphic neumorphic_button">7 </button>
+            <button class="displayFunction neumorphic neumorphic_button">8 </button>
+            <button class="displayFunction neumorphic neumorphic_button">9 </button>
+
+    
+
+            <button class="displayFunction neumorphic neumorphic_button zero">0 </button>
+
+            <button class=" displayFunction neumorphic neumorphic_button ">x</button>
+
+
+
+            <!-- operator buttons -->
+        
+
+        
+            
+            
+
+        </div>              <!--end of button-container-->
+
+            <!-- operator buttons -->
+
+
+            <!-- History button -->
+        <div class="operators-div">
+
+            <div class="top-bar">
+
+    <button id="historyBtn"
+    class="neumorphic neumorphic_button displayFunction">
+
+        ↩
+
+    </button>
+
+</div>
+            <button class="displayFunction neumorphic_button neumorphic  neumorphic_button operator">+</button>
+
+            <button class="displayFunction neumorphic_button neumorphic  neumorphic_button operator">- </button>
+
+            <button class="displayFunction neumorphic_button neumorphic ">**</button>
+        </div>
+
+
+        </div>
+
+        
+
+
+
+</div>
+                        <!-- end of cal-container -->
+
+
+
+                        <div class="history-sidebar neumorphic"
+id="historySidebar">
+
+    <div class="sidebar-header">
+
+        <h2>History</h2>
+
+        <button id="closeSidebar">x</button>
+
+    </div>
+
+    <ul id="historyList"></ul>
+
+</div>
+
+                        <script src="./scripts.js"></script>
+</body>
+</html>
